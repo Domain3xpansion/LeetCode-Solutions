@@ -687,11 +687,13 @@
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0789-kth-largest-element-in-a-stream](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0789-kth-largest-element-in-a-stream) |
 ## Binary Tree
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0789-kth-largest-element-in-a-stream](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0789-kth-largest-element-in-a-stream) |
 ## Combinatorics
 |  |
 | ------- |
@@ -809,11 +811,13 @@
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0096-unique-binary-search-trees) |
+| [0789-kth-largest-element-in-a-stream](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0789-kth-largest-element-in-a-stream) |
 ## Design
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0155-min-stack) |
+| [0789-kth-largest-element-in-a-stream](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0789-kth-largest-element-in-a-stream) |
 | [0860-design-circular-queue](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0860-design-circular-queue) |
 ## Range Minimum/Maximum Query
 |  |
@@ -849,6 +853,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0658-find-k-closest-elements](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
+| [0789-kth-largest-element-in-a-stream](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1014-k-closest-points-to-origin](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1014-k-closest-points-to-origin) |
 ## Monotonic Queue
 |  |
@@ -883,4 +888,8 @@
 |  |
 | ------- |
 | [1014-k-closest-points-to-origin](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1014-k-closest-points-to-origin) |
+## Data Stream
+|  |
+| ------- |
+| [0789-kth-largest-element-in-a-stream](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0789-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
