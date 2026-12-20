@@ -346,6 +346,7 @@
 | [1675-magnetic-force-between-two-balls](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1675-magnetic-force-between-two-balls) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
 | [1848-sum-of-unique-elements](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1848-sum-of-unique-elements) |
+| [1962-single-threaded-cpu](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1962-single-threaded-cpu) |
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1988-minimize-maximum-pair-sum-in-array) |
 | [2000-minimum-speed-to-arrive-on-time](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/2000-minimum-speed-to-arrive-on-time) |
 | [2058-concatenation-of-array](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/2058-concatenation-of-array) |
@@ -479,6 +480,7 @@
 | [1669-minimum-cost-to-cut-a-stick](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1669-minimum-cost-to-cut-a-stick) |
 | [1675-magnetic-force-between-two-balls](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1675-magnetic-force-between-two-balls) |
 | [1777-determine-if-two-strings-are-close](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1777-determine-if-two-strings-are-close) |
+| [1962-single-threaded-cpu](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1962-single-threaded-cpu) |
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1988-minimize-maximum-pair-sum-in-array) |
 | [2117-find-original-array-from-doubled-array](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/2117-find-original-array-from-doubled-array) |
 | [2887-sort-vowels-in-a-string](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/2887-sort-vowels-in-a-string) |
@@ -883,6 +885,7 @@
 | [0692-top-k-frequent-words](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1014-k-closest-points-to-origin](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1014-k-closest-points-to-origin) |
+| [1962-single-threaded-cpu](https://github.com/Domain3xpansion/LeetCode-Solutions/tree/master/1962-single-threaded-cpu) |
 ## Monotonic Queue
 |  |
 | ------- |
